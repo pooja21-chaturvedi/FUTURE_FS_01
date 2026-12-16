@@ -54,9 +54,17 @@ For the deployed frontend, set `VITE_API_URL` to the backend URL.
 - More full-stack projects
 
 ## Screenshots
-EOF
-for f in screenshots/*; do printf '\n![Portfolio screenshot](<%s>)\n' "$f" >> README.md; done
-ls screenshots
-git add -A README.md screenshots
-git commit -m "Complete README with screenshots"
-git push
+
+### Home Page
+
+
+
+<br>
+
+### Projects Section
+
+
+
+<br>
+
+### Contact Form
