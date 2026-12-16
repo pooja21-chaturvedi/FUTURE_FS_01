@@ -1,16 +1,57 @@
-# React + Vite
+cd ~/FUTURE_FS_01
+cat > README.md <<'EOF'
+# Personal Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Live site:** https://future-fs-01-beta.vercel.app
 
-Currently, two official plugins are available:
+## About
+A responsive portfolio showcasing my education, skills, projects and certifications.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Objectives
+- Present my work professionally
+- Let visitors contact me and download my resume
 
-## React Compiler
+## Features
+- Responsive design
+- Project cards with GitHub links
+- Resume download
+- Contact form with email notification, validation and spam protection
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies
+React, Vite, CSS, Node.js, Express, Resend, Vercel, Render
 
-## Expanding the Oxlint configuration
+## Screenshots
+![Home](screenshots/home.png)
+![Projects](screenshots/projects.png)
+![Contact](screenshots/contact.png)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Installation
+    git clone https://github.com/pooja21-chaturvedi/FUTURE_FS_01.git
+    cd FUTURE_FS_01
+    npm install
+    npm run dev
+
+Backend (second terminal):
+
+    cd server
+    npm install
+    node --env-file=.env server.js
+
+## Environment Variables
+Create `server/.env`:
+
+    RESEND_API_KEY=your_key
+    MY_EMAIL=your_email
+    CLIENT_URL=http://localhost:5173
+    PORT=5001
+
+For the deployed frontend, set `VITE_API_URL` to the backend URL.
+
+## Future Improvements
+- Dark mode
+- Project filtering
+- More full-stack projects
+EOF
+git add README.md screenshots
+git commit -m "Update README"
+git push
