@@ -1,20 +1,11 @@
+const git = "https://github.com/pooja21-chaturvedi";
 const projects = [
-  {
-    title: "AI Resume Screening",
-    text: "Reads a resume, predicts a suitable job role, scores it and suggests missing skills.",
-    tech: "Python, Scikit-learn, NLP, Streamlit",
-    github: "https://github.com/pooja21-chaturvedi/AI-Resume-Screening",
-    live: "",
-    image: "https://github.com/pooja21-chaturvedi/AI-Resume-Screening/raw/main/screenshots/home_page.png",
-  },
-  {
-    title: "AI Dashboard Generator",
-    text: "Turns a CSV file into a dashboard with KPIs, charts, forecasting and anomaly detection.",
-    tech: "Python, Pandas, Scikit-learn, Streamlit",
-    github: "https://github.com/pooja21-chaturvedi/AI-Dashboard-Generator",
-    live: "",
-    image: "https://github.com/pooja21-chaturvedi/AI-Dashboard-Generator/raw/main/screenshots/overview_page.png",
-  },
+  ["AI Resume Screening", "Predicts a suitable job role from a resume and suggests missing skills.", "Python, NLP, Streamlit", `${git}/AI-Resume-Screening`],
+  ["AI Dashboard Generator", "Turns a CSV file into a dashboard with KPIs, charts and insights.", "Python, Pandas, Streamlit", `${git}/AI-Dashboard-Generator`],
+  ["Vision Assist AI", "Object detection, currency recognition and voice guidance for visually impaired users.", "Python, OpenCV"],
+  ["ShopNova", "A responsive e-commerce website with simple navigation.", "HTML, CSS, JavaScript"],
+  ["HR Analytics Dashboard", "Analyzes employee performance, attendance and salaries.", "PostgreSQL, Power BI, Excel"],
+  ["Bank Transaction Intelligence Dashboard", "Monitors transactions, customer spending and financial KPIs.", "PostgreSQL, Power BI, Excel"],
 ];
 
 export default function Projects() {
@@ -22,14 +13,12 @@ export default function Projects() {
     <section id="projects">
       <h2>Projects</h2>
       <div className="grid">
-        {projects.map((p) => (
-          <article className="card" key={p.title}>
-            <img src={p.image} alt={`${p.title} screenshot`} />
-            <h3>{p.title}</h3>
-            <p>{p.text}</p>
-            <p><strong>Tech:</strong> {p.tech}</p>
-            <a href={p.github}>GitHub</a>{" "}
-            {p.live && <a href={p.live}>Live Demo</a>}
+        {projects.map(([title, text, tech, link]) => (
+          <article className="card" key={title}>
+            <h3>{title}</h3>
+            <p>{text}</p>
+            <p><strong>Tech:</strong> {tech}</p>
+            {link && <a href={link}>GitHub</a>}
           </article>
         ))}
       </div>
