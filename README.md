@@ -2,28 +2,29 @@ cd ~/FUTURE_FS_01
 cat > README.md <<'EOF'
 # Personal Portfolio Website
 
+A responsive full-stack developer portfolio with a working contact form.
+
 **Live site:** https://future-fs-01-beta.vercel.app
 
 ## About
-A responsive portfolio showcasing my education, skills, projects and certifications.
+This website introduces me, Pooja Chaturvedi, a B.Tech CSIT student, and showcases my education, skills, projects and certifications.
 
 ## Objectives
 - Present my work professionally
 - Let visitors contact me and download my resume
 
 ## Features
+- Home, About, Skills, Projects, Education, Certifications and Contact sections
 - Responsive design
 - Project cards with GitHub links
-- Resume download
+- Downloadable PDF resume
 - Contact form with email notification, validation and spam protection
 
 ## Technologies
-React, Vite, CSS, Node.js, Express, Resend, Vercel, Render
-
-## Screenshots
-![Home](screenshots/home.png)
-![Projects](screenshots/projects.png)
-![Contact](screenshots/contact.png)
+- **Frontend:** React, Vite, CSS
+- **Backend:** Node.js, Express
+- **Email:** Resend
+- **Deployment:** Vercel (frontend), Render (backend)
 
 ## Installation
     git clone https://github.com/pooja21-chaturvedi/FUTURE_FS_01.git
@@ -51,7 +52,11 @@ For the deployed frontend, set `VITE_API_URL` to the backend URL.
 - Dark mode
 - Project filtering
 - More full-stack projects
+
+## Screenshots
 EOF
-git add README.md screenshots
-git commit -m "Update README"
+for f in screenshots/*; do printf '\n![Portfolio screenshot](<%s>)\n' "$f" >> README.md; done
+ls screenshots
+git add -A README.md screenshots
+git commit -m "Complete README with screenshots"
 git push
