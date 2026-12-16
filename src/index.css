@@ -47,5 +47,4 @@ footer { border-top: 1px solid var(--line); background: white; }
 .card h3 { color: #4c1d95; }
 #skills .card h3::before { content: "💻"; display: block; font-size: 2.5rem; }
 #projects .card h3::before { content: "🚀"; display: block; font-size: 2rem; }
-#education .card h3::before { content: "��"; display: block; font-size: 2.5rem; }
 #certifications .card h3::before { content: "🏆"; display: block; font-size: 2.5rem; }
