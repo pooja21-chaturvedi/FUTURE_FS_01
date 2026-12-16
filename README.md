@@ -53,11 +53,18 @@ For the deployed frontend, set `VITE_API_URL` to the backend URL.
 - Project filtering
 - More full-stack projects
 
+
 ## Screenshots
 
 ### Home Page
 
 ![Home Page](screenshots/home.png)
+
+<br>
+
+### About Me
+
+![About Me](screenshots/about.png)
 
 <br>
 
@@ -70,3 +77,5 @@ For the deployed frontend, set `VITE_API_URL` to the backend URL.
 ### Contact Form
 
 ![Contact Form](screenshots/contact.png)
+
+<br>
