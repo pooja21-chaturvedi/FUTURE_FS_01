@@ -57,14 +57,16 @@ For the deployed frontend, set `VITE_API_URL` to the backend URL.
 
 ### Home Page
 
-
+![Home Page](screenshots/home.png)
 
 <br>
 
 ### Projects Section
 
-
+![Projects Section](screenshots/project.png)
 
 <br>
 
 ### Contact Form
+
+![Contact Form](screenshots/contact.png)
