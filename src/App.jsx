@@ -28,7 +28,9 @@ export default function App() {
     return () => window.removeEventListener("hashchange", onChange);
   }, []);
 
-  useEffect(() => window.scrollTo({ top: 0, behavior: "instant" }), [hash]);
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }, [hash]);
 
   const Page = pages[hash.slice(1)] || Hero;
 
